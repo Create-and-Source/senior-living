@@ -1,0 +1,111 @@
+---
+const services = [
+  {
+    number: '01',
+    title: 'Personal Support',
+    description:
+      'Thoughtful assistance with daily routines—morning and evening support, grooming, dressing, mobility, and medication reminders. We encourage independence while ensuring comfort and safety.',
+    features: [
+      'Morning & evening routines',
+      'Grooming & dressing assistance',
+      'Medication reminders',
+      'Mobility & safety support',
+    ],
+  },
+  {
+    number: '02',
+    title: 'Lifestyle & Household',
+    description:
+      'Meaningful companionship paired with attentive household care. From meal preparation tailored to dietary needs to light housekeeping and home organization, we maintain the comfort of home.',
+    features: [
+      'Companionship & engagement',
+      'Meal preparation & nutrition',
+      'Light housekeeping',
+      'Home organization & upkeep',
+    ],
+  },
+  {
+    number: '03',
+    title: 'Concierge Services',
+    description:
+      'Seamless coordination of appointments, transportation, errands, and vendor management. We handle the logistics so your loved one\'s days flow effortlessly.',
+    features: [
+      'Appointment scheduling',
+      'Transportation & accompaniment',
+      'Grocery shopping & errands',
+      'Vendor & household coordination',
+    ],
+  },
+  {
+    number: '04',
+    title: 'Family Support',
+    description:
+      'Consistent updates, post-visit observations, and proactive reporting keep your family informed and connected. We evolve our approach as needs change.',
+    features: [
+      'Consistent family communication',
+      'Post-visit observations',
+      'Proactive care reporting',
+      'Evolving needs coordination',
+    ],
+  },
+];
+---
+
+<section id="services" class="py-28 lg:py-40 bg-white">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-20">
+      <span class="reveal text-gold text-[11px] tracking-[0.3em] uppercase font-medium">
+        Our Services
+      </span>
+      <h2 class="reveal reveal-delay-1 font-heading text-4xl lg:text-[3.25rem] font-semibold text-espresso leading-[1.15] mt-5">
+        Tailored to Your<br />Family's Needs
+      </h2>
+      <div class="reveal reveal-delay-2 w-10 h-[1.5px] bg-gold/40 mx-auto mt-7"></div>
+      <p class="reveal reveal-delay-2 text-taupe leading-relaxed mt-7 text-[15px]">
+        We do not believe care should feel transactional. Every service is
+        delivered with intention, warmth, and an unwavering commitment to your
+        family's well-being.
+      </p>
+    </div>
+
+    <!-- Services Grid -->
+    <div class="grid md:grid-cols-2 gap-6 lg:gap-8">
+      {
+        services.map((service, index) => (
+          <div
+            class={`reveal reveal-delay-${index + 1} group relative bg-cream/60 border border-sand/40 p-10 lg:p-12 transition-all duration-500 hover:shadow-xl hover:shadow-espresso/[0.04] hover:-translate-y-1 hover:border-gold/20`}
+          >
+            {/* Number */}
+            <span class="font-heading text-5xl font-light text-gold/25 leading-none">
+              {service.number}
+            </span>
+
+            {/* Divider */}
+            <div class="w-10 h-[1px] bg-gold/25 mt-5 mb-6 group-hover:w-16 group-hover:bg-gold/50 transition-all duration-500" />
+
+            {/* Title */}
+            <h3 class="font-heading text-2xl lg:text-[1.7rem] font-semibold text-espresso">
+              {service.title}
+            </h3>
+
+            {/* Description */}
+            <p class="text-taupe text-[14px] leading-[1.85] mt-4">
+              {service.description}
+            </p>
+
+            {/* Features */}
+            <ul class="mt-6 flex flex-col gap-2.5">
+              {service.features.map((feature) => (
+                <li class="flex items-center gap-3 text-[13px] text-charcoal/70">
+                  <div class="w-1 h-1 rounded-full bg-gold/60 shrink-0" />
+                  {feature}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

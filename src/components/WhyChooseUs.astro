@@ -1,0 +1,70 @@
+---
+const differentiators = [
+  {
+    title: 'Concierge-Level Service',
+    description:
+      'Not transactional or shift-based. We deliver an elevated service experience built on trust, consistency, and genuine care.',
+  },
+  {
+    title: 'Consistent Caregivers',
+    description:
+      'We prioritize continuity, ensuring your loved one is supported by the same familiar, trusted professionals.',
+  },
+  {
+    title: 'Proactive Communication',
+    description:
+      'Structured updates and thoughtful observations after every visit keep families informed, reassured, and connected.',
+  },
+  {
+    title: 'Locally Owned & Personal',
+    description:
+      'We are a relationship-focused company, not a corporate franchise. Every client and family truly matters to us.',
+  },
+  {
+    title: 'Customized Care Plans',
+    description:
+      'No two clients are alike. Every plan is carefully tailored to individual needs, preferences, routines, and lifestyle.',
+  },
+  {
+    title: 'Discreet & Professional',
+    description:
+      'Built for private, high-trust households. We bring polish, discretion, and deeply respectful care to every interaction.',
+  },
+];
+---
+
+<section class="py-28 lg:py-40">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <!-- Section Header -->
+    <div class="text-center max-w-3xl mx-auto mb-20">
+      <span class="reveal text-gold text-[11px] tracking-[0.3em] uppercase font-medium">
+        The Difference
+      </span>
+      <h2 class="reveal reveal-delay-1 font-heading text-4xl lg:text-[3.25rem] font-semibold text-espresso leading-[1.15] mt-5">
+        Why Families Trust<br />Sonoran
+      </h2>
+      <div class="reveal reveal-delay-2 w-10 h-[1.5px] bg-gold/40 mx-auto mt-7"></div>
+      <p class="reveal reveal-delay-2 text-taupe leading-relaxed mt-7 text-[15px]">
+        Our approach is personalized, proactive, and intentionally high-touch.
+        We are built for families who value trust, consistency, and elevated
+        service.
+      </p>
+    </div>
+
+    <!-- Differentiators Grid -->
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-12 lg:gap-y-14">
+      {
+        differentiators.map((item, index) => (
+          <div class={`reveal reveal-delay-${(index % 3) + 1} pl-7 border-l-[2px] border-gold/25 hover:border-gold/60 transition-colors duration-500`}>
+            <h3 class="font-heading text-xl lg:text-[1.4rem] font-semibold text-espresso leading-snug">
+              {item.title}
+            </h3>
+            <p class="text-taupe text-[14px] leading-[1.85] mt-3">
+              {item.description}
+            </p>
+          </div>
+        ))
+      }
+    </div>
+  </div>
+</section>

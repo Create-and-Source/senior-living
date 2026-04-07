@@ -1,0 +1,96 @@
+---
+const benefits = [
+  {
+    title: 'Reduce Stress',
+    description:
+      'Let go of the constant worry. With consistent, dependable support in place, you can focus on being a daughter or son—not a care coordinator.',
+  },
+  {
+    title: 'Provide Clarity',
+    description:
+      'Proactive updates and transparent communication mean you always know how your loved one is doing, without having to ask.',
+  },
+  {
+    title: 'Ensure Reliability',
+    description:
+      'No missed visits, no unfamiliar faces. Our commitment to consistency means your family can depend on us—every single day.',
+  },
+];
+---
+
+<section class="py-28 lg:py-40">
+  <div class="max-w-7xl mx-auto px-6 lg:px-12">
+    <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+      <!-- Decorative Quote Card -->
+      <div class="reveal order-2 lg:order-1">
+        <div class="relative bg-linen p-10 lg:p-14">
+          <!-- Large decorative quote mark -->
+          <div class="absolute top-6 left-8 font-heading text-[120px] leading-none text-gold/[0.08] select-none pointer-events-none">
+            &ldquo;
+          </div>
+
+          <!-- Quote -->
+          <div class="relative">
+            <p class="font-heading text-2xl lg:text-[1.75rem] text-espresso italic leading-[1.6] pt-12">
+              We protect not only safety, but dignity, routine, and quality of life.
+            </p>
+            <div class="w-10 h-[1.5px] bg-gold/40 mt-8"></div>
+            <p class="text-[11px] tracking-[0.2em] uppercase text-taupe mt-5">
+              Our Promise to Every Family
+            </p>
+          </div>
+        </div>
+
+        <!-- Additional context below -->
+        <div class="mt-8 flex gap-8">
+          <div class="flex-1 pt-6 border-t border-sand/60">
+            <p class="font-heading text-2xl font-semibold text-gold">Dignity</p>
+            <p class="text-taupe text-[13px] mt-1">Always preserved</p>
+          </div>
+          <div class="flex-1 pt-6 border-t border-sand/60">
+            <p class="font-heading text-2xl font-semibold text-gold">Trust</p>
+            <p class="text-taupe text-[13px] mt-1">Always earned</p>
+          </div>
+          <div class="flex-1 pt-6 border-t border-sand/60">
+            <p class="font-heading text-2xl font-semibold text-gold">Care</p>
+            <p class="text-taupe text-[13px] mt-1">Always personal</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Content Column -->
+      <div class="order-1 lg:order-2">
+        <span class="reveal text-gold text-[11px] tracking-[0.3em] uppercase font-medium">
+          For Families
+        </span>
+
+        <h2 class="reveal reveal-delay-1 font-heading text-4xl lg:text-[3.25rem] font-semibold text-espresso leading-[1.15] mt-5">
+          Peace of Mind for<br />Your Family
+        </h2>
+
+        <p class="reveal reveal-delay-2 text-taupe leading-[1.85] mt-8 text-[15px]">
+          We understand the weight of managing care for a parent or loved one.
+          The constant questions, the daily coordination, the worry that things
+          might fall through the cracks. Sonoran Senior Concierge exists to lift
+          that burden—so you can focus on what matters most.
+        </p>
+
+        <!-- Benefits -->
+        <div class="mt-10 flex flex-col gap-8">
+          {
+            benefits.map((benefit, index) => (
+              <div class={`reveal reveal-delay-${index + 2}`}>
+                <h3 class="font-heading text-xl font-semibold text-espresso">
+                  {benefit.title}
+                </h3>
+                <p class="text-taupe text-[14px] leading-[1.85] mt-2">
+                  {benefit.description}
+                </p>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
